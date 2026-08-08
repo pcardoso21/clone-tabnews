@@ -24,7 +24,7 @@ function Home() {
             mais me tocou: 
         </p>
         <h2>"Onde está ela? Que morte? Não havia mais medo porque não havia
-            mais morte. Em vez de morte, havia luz. "Liev Tolstói"
+            mais morte. Em vez de morte, havia luz. "Tolstói, Liev"
         </h2>
         </div>
     )
