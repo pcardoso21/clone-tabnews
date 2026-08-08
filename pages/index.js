@@ -19,8 +19,9 @@ function Home() {
             ainda lerei, deixo clara a minha ansiedade para chegar o momento, procuro me aprofundar
             na literatura russa, que até agora foi a que mais me tocou, até então Liev Tolstói
             é o meu autor preferido, mas ainda estou iniciando, certamente mudará, anseio por 
-            ler obras de Clarice Lispector, George Orwell, Pushkin, entre outros diversos gênios.
-            Mas até então, deixo apenas uma frase do livro que mais me tocou: 
+            ler obras de Clarice Lispector, George Orwell, Pushkin, Graciliano Ramos, 
+            entre outros diversos gênios. Mas até então, deixo apenas uma frase do livro que 
+            mais me tocou: 
         </p>
         <h2>"Onde está ela? Que morte? Não havia mais medo porque não havia
             mais morte. Em vez de morte, havia luz. "Liev Tolstói"
